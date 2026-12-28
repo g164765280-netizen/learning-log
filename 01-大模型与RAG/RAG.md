@@ -48,7 +48,7 @@ Chunk 配置要一起看 Embedding 模型适配度、用户问题粒度、文档
 
 > DevFlow · 优化流程
 
-![DevFlow 优化流程](配图/devflow-retrieval.png)
+![DevFlow 优化流程](../配图/devflow-retrieval.png)
 
 ### RS-Agent · 语料隔离与切块迭代
 
@@ -135,7 +135,7 @@ h = int(hashlib.sha256(p["arxiv_id"].encode()).hexdigest(), 16) % 1000
 - **实时更新**。关注新增或修改的内容何时能被查到。
 - **关键词融合**。关键词和向量分别打分，随后再融合。它与元数据过滤可以搭配使用。
 
-![image-20261201151100799](配图/rag-vector-index.png)
+![image-20261201151100799](../配图/rag-vector-index.png)
 
 **Milvus**。原笔记关注分布式部署、读写节点分离、横向扩容和并发查询，记录的目标数据量级是百万到十亿。实际容量还取决于向量维度、索引和资源配置。
 
